@@ -299,6 +299,7 @@ async def advanced_example():
 - Integration projects
 - Fork repositories
 - Community contributions
+- [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) - Group recorded workflow steps into ordered n8n mission manifests and compare successive passes.
 
 ## Contributing
 
